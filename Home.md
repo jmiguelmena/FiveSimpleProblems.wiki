@@ -1,6 +1,6 @@
 # Five programming problems every Software Engineer should be able to solve in less than 1 hour
 
-[Reference Link](https://www.shiftedup.com/2015/05/07/five-programming-problems-every-software-engineer-should-be-able-to-solve-in-less-than-1-hour)
+[Original Blog by Santiago L. Valderrama](https://www.shiftedup.com/2015/05/07/five-programming-problems-every-software-engineer-should-be-able-to-solve-in-less-than-1-hour)
 
 ## Problem 1
 
